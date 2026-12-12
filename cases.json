@@ -1,0 +1,17 @@
+{
+  "query": "Community gardens provide fresh vegetables to local households. Volunteers share gardening tools and teach children how to grow food. Rainwater collection reduces dependence on municipal water supplies. Shared green spaces also encourage neighbors to meet and exchange knowledge.",
+  "cases": [
+    {"name":"Exact copy","expected":1,"text":"Community gardens provide fresh vegetables to local households. Volunteers share gardening tools and teach children how to grow food. Rainwater collection reduces dependence on municipal water supplies. Shared green spaces also encourage neighbors to meet and exchange knowledge."},
+    {"name":"Case and punctuation","expected":1,"text":"COMMUNITY GARDENS provide fresh vegetables to local households! Volunteers share gardening tools and teach children how to grow food; Rainwater collection reduces dependence on municipal water supplies. Shared green spaces also encourage neighbors to meet and exchange knowledge."},
+    {"name":"Partial copy","expected":1,"text":"A school newsletter described its spring activities. Volunteers share gardening tools and teach children how to grow food. The group meets every Saturday and invites families to join."},
+    {"name":"Lightly edited","expected":1,"text":"Community gardens offer fresh vegetables to nearby households. Volunteers share garden tools and teach children how to grow food. Rainwater collection decreases dependence on municipal water supplies. Shared green spaces encourage neighbors to meet and share knowledge."},
+    {"name":"Reordered sentences","expected":1,"text":"Rainwater collection reduces dependence on municipal water supplies. Shared green spaces also encourage neighbors to meet and exchange knowledge. Community gardens provide fresh vegetables to local households. Volunteers share gardening tools and teach children how to grow food."},
+    {"name":"Attributed quotation","expected":1,"text":"The project statement says: 'Volunteers share gardening tools and teach children how to grow food.' This quotation is attributed here to the original author."},
+    {"name":"Deep paraphrase","expected":1,"text":"Neighborhood allotments supply produce to residents. Helpers lend equipment and introduce youngsters to cultivation. Capturing precipitation saves tap water, while communal outdoor areas build social connections and allow people to learn from each other."},
+    {"name":"Related topic","expected":0,"text":"Urban agriculture programs often require soil testing, accessible raised beds, compost management and a schedule for maintenance. Local councils may allocate public land for these initiatives."},
+    {"name":"Short shared phrase","expected":0,"text":"Fresh vegetables are displayed in a supermarket beside packaged rice and fruit. Customers pay for their purchases at a checkout counter."},
+    {"name":"Unrelated astronomy","expected":0,"text":"Astronomers measure the brightness of distant stars and estimate their temperature using spectral observations. Telescopes collect light over extended periods."},
+    {"name":"Unrelated software","expected":0,"text":"A database index improves query speed by maintaining a searchable structure. Transactions must be committed before changes become visible to other clients."},
+    {"name":"Unrelated music","expected":0,"text":"A violinist practices scales and bowing techniques before performing a concerto. The conductor coordinates the ensemble during rehearsals."}
+  ]
+}

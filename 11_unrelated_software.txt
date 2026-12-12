@@ -1,0 +1,1 @@
+A database index improves query speed by maintaining a searchable structure. Transactions must be committed before changes become visible to other clients.

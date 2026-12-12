@@ -1,0 +1,1 @@
+FastAPI TestClient GET /, GET /api/examples, POST /api/check verified. Chromium rendered actual API response using page.set_content and render(). Live browser fetch and download not exercised.

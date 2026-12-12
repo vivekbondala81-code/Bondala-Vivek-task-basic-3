@@ -1,0 +1,21 @@
+test_api_examples (test_checker.CheckerTests.test_api_examples) ... ok
+test_api_health (test_checker.CheckerTests.test_api_health) ... ok
+test_api_invalid (test_checker.CheckerTests.test_api_invalid) ... ok
+test_api_valid (test_checker.CheckerTests.test_api_valid) ... ok
+test_corpus_independent (test_checker.CheckerTests.test_corpus_independent) ... ok
+test_empty (test_checker.CheckerTests.test_empty) ... ok
+test_identical (test_checker.CheckerTests.test_identical) ... ok
+test_normalization (test_checker.CheckerTests.test_normalization) ... ok
+test_partial (test_checker.CheckerTests.test_partial) ... ok
+test_reports (test_checker.CheckerTests.test_reports) ... ok
+test_short (test_checker.CheckerTests.test_short) ... ok
+test_size (test_checker.CheckerTests.test_size) ... ok
+test_source_count (test_checker.CheckerTests.test_source_count) ... ok
+test_source_name (test_checker.CheckerTests.test_source_name) ... ok
+test_threshold (test_checker.CheckerTests.test_threshold) ... ok
+test_unrelated (test_checker.CheckerTests.test_unrelated) ... ok
+
+----------------------------------------------------------------------
+Ran 16 tests in 0.047s
+
+OK
