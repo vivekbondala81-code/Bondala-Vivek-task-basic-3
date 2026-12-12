@@ -1,0 +1,10 @@
+scikit-learn==1.8.0
+nltk==3.9.2
+rapidfuzz==3.14.3
+pandas==2.2.3
+numpy==2.3.5
+matplotlib==3.10.8
+fastapi==0.128.2
+uvicorn==0.48.0
+httpx==0.28.1
+jupyter
